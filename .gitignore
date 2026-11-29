@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+company_reviews.csv
+*.xlsx
+*.xls
+*.hyper
+*.twb
+*.twbx

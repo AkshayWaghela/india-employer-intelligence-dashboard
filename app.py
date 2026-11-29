@@ -20,7 +20,7 @@ st.set_page_config(
 # 1. CONFIGURATION
 # ============================================================
 
-DATA_PATH = "data/company_reviews.csv"
+DATA_PATH = "Company_Analytics_Dashboard.csv"
 
 NAVY = "#142B45"
 BLUE = "#2878B5"
